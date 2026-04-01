@@ -1,0 +1,6 @@
+name: GaryTagger
+version: 1.0
+main: me.wenwen.garytagger.GaryTagger
+api-version: 1.20
+author: Wenwen
+description: Add tag 'g' to players whose names contain 'gary'
